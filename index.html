@@ -110,7 +110,7 @@ section.block{padding:110px 0}
 .proj:nth-child(1) .result{color:#fff}
 .proj:nth-child(1) .result small{color:rgba(255,255,255,.75)}
 .proj:nth-child(1) .tags span{background:rgba(255,255,255,.14);color:#fff}
-.proj:nth-child(6){background:var(--lilac)}
+.proj:nth-child(8){background:var(--lilac)}
 .result{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--plum);font-weight:500}
 .result small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--ink-soft);margin-top:8px;font-weight:500}
 .proj h3{font-size:1.25rem;font-weight:700;line-height:1.3}
@@ -412,6 +412,15 @@ footer{margin-top:90px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1
           <li>Flask inference API with maintenance scheduling and a real-time monitoring dashboard.</li>
         </ul>
         <div class="tags"><span>PySpark</span><span>Azure IoT Hub</span><span>Databricks</span><span>MLflow</span><span>Flask</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="result">40+<small>ML features · 5K customers scored</small></div>
+        <h3>Churn Prediction &amp; Prevention System</h3>
+        <ul>
+          <li>End-to-end ML pipeline in Snowflake: Snowpark stored procedures for data generation, feature engineering via SQL CTEs, and 4-model comparison with XGBoost winning at 0.76 AUC-ROC.</li>
+          <li>Deployed model as a SQL-callable Python UDF — zero data movement, weekly automated scoring via Snowflake Tasks, with risk-tiered retention recommendations in Tableau dashboards.</li>
+        </ul>
+        <div class="tags"><span>Snowflake</span><span>Snowpark</span><span>XGBoost</span><span>Python UDF</span><span>SQL</span><span>Tableau</span></div>
       </article>
     </div>
 
